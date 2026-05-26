@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta name="google-site-verification" content="ZYOvjeJJBRDhwaKzm-V8Uo4R67LwuugEE7bqCRzVQjs" />
+<!-- Favicon -->
+<link rel="icon" type="galego trekinng com fundo.png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Agência Galego Trekking — Viva os Lençóis Maranhenses com quem nasceu neles. Guia nativo, 14 anos de experiência, roteiros exclusivos em 4x4, quadriciclo, caiaque, acampamento e travessias." />
+<meta name="theme-color" content="#FF7A00" />
+<title>Agência Galego Trekking — Lençóis Maranhense </title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner container">
+    <a href="#home" class="nav__logo" aria-label="Galego Trekking">
+      <img src="https://customer-assets.emergentagent.com/job_5d8f46e0-0727-4684-8adf-743b03ab646a/artifacts/5vaqdp6j_logo%20galego%20trekking%20sem%20fundo.png" alt="Galego Trekking" />
+    </a>
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#roteiros">Roteiros</a>
+      <a href="#passeios">Passeios</a>
+      <a href="#travessias">Travessias</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#reserva" class="btn btn--tiffany nav__cta">
+      <i class="fa-solid fa-compass"></i> Reservar
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile" id="navMobile">
+    <a href="#sobre">Sobre</a>
+    <a href="#roteiros">Roteiros</a>
+    <a href="#passeios">Passeios</a>
+    <a href="#travessias">Travessias</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contato">Contato</a>
+    <a href="#reserva" class="btn btn--orange">Reservar agora</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <img src="imagem de fundo site 1.jpeg"
+         onerror="this.src='https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?auto=format&fit=crop&w=2000&q=80'"
+         alt="Lençóis Maranhenses" />
+    <div class="hero__vignette"></div>
+    <div class="hero__grain"></div>
+  </div>
+
+  <div class="hero__content container">
+    <div class="hero__tag reveal">
+      <span class="dot"></span> Lençóis Maranhenses · Atins / Barreirinhas
+    </div>
+    <h1 class="hero__title reveal">
+      Você não faz uma travessia.<br/>
+      <em>Você vive os Lençóis</em> com quem <span class="accent">nasceu neles.</span>
+    </h1>
+    <p class="hero__sub reveal">
+      12 Guias nativos com <strong>14 anos de experiência</strong>. Roteiros exclusivos,
+      lagoas escondidas e uma aventura real — sem GPS, só memória da terra. Temos guia tradutor de inglês e português.
+    </p>
+    <div class="hero__ctas reveal">
+      <a href="#passeios" class="btn btn--orange btn--lg">
+        <i class="fa-solid fa-mountain-sun"></i> Ver Passeios
+      </a>
+      <a id="heroWhats" href="#" class="btn btn--whats btn--lg">
+        <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+      </a>
+    </div>
+
+    <div class="hero__stats reveal">
+      <div><strong>14</strong><span>anos guiando</span></div>
+      <div><strong>+2.5k</strong><span>viajantes</span></div>
+      <div><strong>4.9★</strong><span>avaliações</span></div>
+    </div>
+
+    <button class="hero__scroll" onclick="document.getElementById('sobre').scrollIntoView({behavior:'smooth'})" aria-label="Rolar">
+      <span></span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Lagoas Azuis</span><i>◆</i>
+    <span>Pôr do Sol nas Dunas</span><i>◆</i>
+    <span>12 Guias Nativos</span><i>◆</i>
+    <span>Cultura Maranhense</span><i>◆</i>
+    <span>4x4 · Quadriciclo · Caiaque</span><i>◆</i>
+    <span>Travessias</span><i>◆</i>
+    <span>Lagoas Azuis</span><i>◆</i>
+    <span>Pôr do Sol nas Dunas</span><i>◆</i>
+    <span>12 Guias Nativos</span><i>◆</i>
+    <span>Cultura Maranhense</span><i>◆</i>
+  </div>
+</div>
+
+<!-- ============ SOBRE ============ -->
+<section class="sobre" id="sobre">
+  <div class="container sobre__grid">
+    <div class="sobre__img reveal">
+      <img src="galego trekinng com fundo.png" alt="Guia Galego"/>
+      <div class="sobre__badge">
+        <strong>14 anos</strong><span>de aventura real</span>
+      </div>
+    </div>
+    <div class="sobre__text">
+      <span class="eyebrow reveal">Nossa História</span>
+      <h2 class="h2 reveal">Nascido entre dunas,<br/><em>criado pelo vento</em>.</h2>
+      <p class="reveal">
+        Eu sou <strong>Galego</strong>. Cresci dentro dos Lençóis, onde minha família vive
+        há gerações entre oásis e areia branca. Cada lagoa tem um nome. Cada duna, uma
+        história. Eu e mais 12 guias, levamos você até onde o mapa não alcança.
+      </p>
+      <p class="reveal">
+        Não é um passeio turístico. É uma imersão na cultura, na comida, na gente e nos
+        segredos que só quem nasceu aqui conhece. Sem GPS, sem pressa, sem roteiro genérico.
+      </p>
+      <div class="sobre__signature reveal">
+        <svg width="120" height="50" viewBox="0 0 120 50"><path d="M5 35 C 20 10, 40 45, 55 20 S 85 40, 115 15" stroke="#FF7A00" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        <small>Galego · Guia nativo</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFERENCIAIS ============ -->
+<section class="diff" id="diferenciais">
+  <div class="container">
+    <span class="eyebrow reveal">Por que Galego Trekking</span>
+    <h2 class="h2 reveal">Aventura autêntica, <em>do jeito nativo</em>.</h2>
+
+    <div class="diff__grid">
+      <div class="diff__card reveal">
+        <div class="diff__icon"><i class="fa-solid fa-person-hiking"></i></div>
+        <h3>12 Guias Nativos</h3>
+        <p>Nascido nos Lençóis. Conhece cada duna pelo nome.</p>
+      </div>
+      <div class="diff__card reveal">
+        <div class="diff__icon"><i class="fa-solid fa-medal"></i></div>
+        <h3>14 Anos de Estrada</h3>
+        <p>Mais de 2.500 viajantes guiados com segurança.</p>
+      </div>
+      <div class="diff__card reveal">
+        <div class="diff__icon"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h3>Roteiros Exclusivos</h3>
+        <p>Lugares que o turismo comum não alcança.</p>
+      </div>
+      <div class="diff__card reveal">
+        <div class="diff__icon"><i class="fa-solid fa-people-group"></i></div>
+        <h3>Cultura Local</h3>
+        <p>Contato real com comunidades e tradições.</p>
+      </div>
+      <div class="diff__card reveal">
+        <div class="diff__icon"><i class="fa-solid fa-leaf"></i></div>
+        <h3>Experiência Autêntica</h3>
+        <p>Nada genérico. Tudo vivido, sentido, contado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROTEIROS ============ -->
+<section class="roteiros" id="roteiros">
+  <div class="container">
+    <span class="eyebrow reveal">Modalidades</span>
+    <h2 class="h2 reveal">Nossos Roteiros</h2>
+    <div class="roteiros__row">
+      <div class="roteiros__pill reveal"><i class="fa-solid fa-truck-pickup"></i> 4x4</div>
+      <div class="roteiros__pill reveal"><i class="fa-solid fa-motorcycle"></i> Quadriciclo</div>
+      <div class="roteiros__pill reveal"><i class="fa-solid fa-water"></i> Caiaque</div>
+      <div class="roteiros__pill reveal"><i class="fa-solid fa-campground"></i> Acampamento</div>
+      <div class="roteiros__pill reveal"><i class="fa-solid fa-shoe-prints"></i> Mini Trekking</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INCLUSOS ============ -->
+<section class="inclusos">
+  <div class="container">
+    <span class="eyebrow reveal">O que está incluso</span>
+    <h2 class="h2 reveal">Tudo pensado para você <em>viver o momento</em>.</h2>
+    <div class="inclusos__grid">
+      <div class="inc reveal"><i class="fa-solid fa-bottle-water"></i><span>Água Mineral</span></div>
+      <div class="inc reveal"><i class="fa-solid fa-umbrella-beach"></i><span>Sombreiro</span></div>
+      <div class="inc reveal"><i class="fa-solid fa-chair"></i><span>Cadeiras de Praia</span></div>
+      <div class="inc reveal"><i class="fa-solid fa-user-tie"></i><span>12 Guias Especializados</span></div>
+      <div class="inc reveal"><i class="fa-solid fa-hand-holding-heart"></i><span>Cultura Local</span></div>
+      <div class="inc reveal"><i class="fa-solid fa-utensils"></i><span>Gastronomia Regional</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PASSEIOS ============ -->
+<section class="passeios" id="passeios">
+  <div class="container">
+    <span class="eyebrow reveal">Escolha seu passeio</span>
+    <h2 class="h2 reveal">Passeios <em>inesquecíveis</em>.</h2>
+    <h2 class="h2 reveal">Saindo de <em>Santo Amaro do Maranhão</em>.</h2>
+    <p class="passeios__help reveal">
+      <i class="fa-solid fa-circle-info"></i>
+      Você pode selecionar <strong>mais de um passeio</strong> — eles serão adicionados automaticamente ao formulário abaixo.
+    </p>
+
+    <div class="passeios__grid" id="passeiosGrid">
+      <!-- cards gerados via JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAVESSIAS ============ -->
+<section class="travessias" id="travessias">
+  <div class="travessias__bg"></div>
+  <div class="container travessias__inner">
+    <span class="eyebrow eyebrow--light reveal">Experiência Premium</span>
+    <h2 class="h2 h2--light reveal">Travessias <em>Lençóis Maranhenses</em></h2>
+    <p class="travessias__lead reveal">
+      A forma mais profunda de atravessar os Lençóis. Dias de caminhada entre oásis,
+      noites em pousadas nativas, gastronomia regional e estrelas que você nunca viu antes.
+     Ponto de apoio (casa dos nativos) Passeio de barco pelo rio preguiças,
+     4x4 para o início, e na finalização da travessia!
+     Observação: As pernoites serão em redes
+    </p>
+
+    <div class="travessias__grid">
+      <article class="trav reveal" data-select="Travessia 3 dias / 2 noites">
+        <header><span>03</span> <small>dias</small></header>
+        <h3>3 dias / 2 noites</h3>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 12 Guias nativos</li>
+          <li><i class="fa-solid fa-check"></i> Alimentação regional</li>
+          <li><i class="fa-solid fa-check"></i> 2 pernoites em pousadas</li>
+        </ul>
+        <button class="btn btn--outline btn--full select-btn">Selecionar travessia</button>
+      </article>
+      <article class="trav trav--featured reveal" data-select="Travessia 4 dias / 3 noites">
+        <div class="trav__ribbon">Mais procurada</div>
+        <header><span>04</span> <small>dias</small></header>
+        <h3>4 dias / 3 noites</h3>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 12 Guias nativos</li>
+          <li><i class="fa-solid fa-check"></i> Alimentação completa</li>
+          <li><i class="fa-solid fa-check"></i> 3 pernoites em oásis</li>
+          <li><i class="fa-solid fa-check"></i> Pôr do sol + noite estrelada</li>
+        </ul>
+        <button class="btn btn--orange btn--full select-btn">Selecionar travessia</button>
+      </article>
+      <article class="trav reveal" data-select="Travessia 5 dias / 4 noites">
+        <header><span>05</span> <small>dias</small></header>
+        <h3>5 dias / 4 noites</h3>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 12 Guias nativos</li>
+          <li><i class="fa-solid fa-check"></i> Alimentação regional</li>
+          <li><i class="fa-solid fa-check"></i> 4 pernoites</li>
+          <li><i class="fa-solid fa-check"></i> Imersão cultural profunda</li>
+        </ul>
+        <button class="btn btn--outline btn--full select-btn">Selecionar travessia</button>
+      </article>
+      <article class="trav trav--featured reveal" data-select="Travessia 4 dias / 3 noites">
+        <div class="trav__ribbon">Mais procurada</div>
+        <header><span>02</span> <small>dias</small></header>
+        <h3>2 dias / 1 noite / Mini Trekking</h3>
+        <ul>
+          <li><i class="fa-solid fa-check"></i>  Diversas paradas para banho nas lagoas do caminho</li>
+          <li><i class="fa-solid fa-check"></i> 1 pernoites de hospedagem</li>
+          <li><i class="fa-solid fa-check"></i>  Refeições com café da manhã incluso</li>
+          <li><i class="fa-solid fa-check"></i>  Transporte 4x4 do porto de santo amaro a emendadas Guiamento durante todo mini trekking </li>
+        </ul>
+        <button class="btn btn--orange btn--full select-btn">Selecionar travessia</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NÃO INCLUSO / LEVAR ============ -->
+<section class="info">
+  <div class="container info__grid">
+    <div class="info__card reveal">
+      <h3><i class="fa-solid fa-circle-xmark"></i> Não incluso</h3>
+      <ul>
+        <li>Transportes de longa distância</li>
+        <li>Bebidas</li>
+        <li>Algumas refeições extras</li>
+      </ul>
+    </div>
+    <div class="info__card info__card--tiffany reveal">
+      <h3><i class="fa-solid fa-bag-shopping"></i> O que levar</h3>
+      <ul>
+        <li>Mochila</li>
+        <li>Água</li>
+        <li>Protetor solar</li>
+        <li>Roupas leves</li>
+        <li>Óculos de sol</li>
+        <li>Chapéu</li>
+        <li>Meias canos longo</li>
+        <li>Repelente</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ GALERIA ============ -->
+<section class="galeria" id="galeria">
+  <div class="container">
+    <span class="eyebrow reveal">Galeria</span>
+    <h2 class="h2 reveal">Um pedaço do que <em>te espera</em>.</h2>
+
+
+
+
+
+    <!-- Fotos - TODAS AS FOTOS LOCAIS -->
+    <div class="galeria__fotos" id="tab-fotos">
+      <figure class="photo photo--sq reveal" data-lightbox="foto1">
+        <img src="IMG-20260501-WA0177.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 1" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto2">
+        <img src="IMG-20260501-WA0178.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 2" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto3">
+        <img src="IMG-20260501-WA0179.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 3" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto4">
+        <img src="IMG-20260501-WA0180.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 4" loading="lazy">
+      </figure>
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto7">
+        <img src="IMG-20260501-WA0183.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 7" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto8">
+        <img src="IMG-20260501-WA0184.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 8" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto9">
+        <img src="IMG-20260501-WA0185.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 9" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto10">
+        <img src="IMG-20260501-WA0186.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 10" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto11">
+        <img src="IMG-20260501-WA0187.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 11" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto14">
+        <img src="IMG-20260501-WA0190.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 14" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto21">
+        <img src="IMG-20260501-WA0198.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 21" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto22">
+        <img src="IMG-20260501-WA0199.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 22" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto24">
+        <img src="IMG-20260501-WA0201.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 24" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto25">
+        <img src="IMG-20260501-WA0202.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 25" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto26">
+        <img src="IMG-20260501-WA0203.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 26" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto27">
+        <img src="IMG-20260501-WA0204.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 27" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto30">
+        <img src="IMG-20260501-WA0207.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 30" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto31">
+        <img src="IMG-20260501-WA0208.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 31" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto32">
+        <img src="IMG-20260501-WA0209.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 32" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto33">
+        <img src="IMG-20260501-WA0210.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 33" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto34">
+        <img src="IMG-20260501-WA0211.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 34" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto35">
+        <img src="IMG-20260501-WA0212.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 35" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto36">
+        <img src="IMG-20260501-WA0213.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 36" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto37">
+        <img src="IMG-20260501-WA0214.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 37" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto38">
+        <img src="IMG-20260501-WA0215.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 38" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto39">
+        <img src="IMG-20260501-WA0216.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 39" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto40">
+        <img src="IMG-20260501-WA0217.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 40" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto41">
+        <img src="IMG-20260501-WA0219.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 41" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto42">
+        <img src="IMG-20260501-WA0220.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 42" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto43">
+        <img src="IMG-20260501-WA0221.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 43" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto44">
+        <img src="IMG-20260501-WA0222.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 44" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto45">
+        <img src="IMG-20260501-WA0223.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 45" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto46">
+        <img src="IMG-20260501-WA0224.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 46" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto47">
+        <img src="IMG-20260501-WA0225.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 47" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto48">
+        <img src="IMG-20260501-WA0226.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 48" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto49">
+        <img src="IMG-20260501-WA0227.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 49" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto50">
+        <img src="IMG-20260501-WA0228.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 50" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto51">
+        <img src="IMG-20260501-WA0229.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 51" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto52">
+        <img src="IMG-20260501-WA0230.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 52" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto53">
+        <img src="IMG-20260501-WA0231.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 53" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto54">
+        <img src="IMG-20260501-WA0232.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 54" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto55">
+        <img src="IMG-20260501-WA0233.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 55" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto56">
+        <img src="IMG-20260501-WA0234.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 56" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto57">
+        <img src="IMG-20260501-WA0235.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 57" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto58">
+        <img src="IMG-20260501-WA0236.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 58" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto59">
+        <img src="IMG-20260501-WA0238.jpg.jpeg" alt="Lençóis Maranhenses - Galeria Foto 59" loading="lazy">
+      </figure>
+
+       <figure class="photo photo--tall reveal" data-lightbox="foto50">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (1).jpeg" alt="Lençóis Maranhenses - Galeria Foto 50" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto51">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (2).jpeg" alt="Lençóis Maranhenses - Galeria Foto 51" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto52">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (3).jpeg" alt="Lençóis Maranhenses - Galeria Foto 52" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto53">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (4).jpeg" alt="Lençóis Maranhenses - Galeria Foto 53" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto54">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (5).jpeg" alt="Lençóis Maranhenses - Galeria Foto 54" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto55">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (6).jpeg" alt="Lençóis Maranhenses - Galeria Foto 55" loading="lazy">
+      </figure>
+      <figure class="photo photo--wide reveal" data-lightbox="foto56">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (7).jpeg" alt="Lençóis Maranhenses - Galeria Foto 56" loading="lazy">
+      </figure>
+      <figure class="photo photo--tall reveal" data-lightbox="foto57">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05 (8).jpeg" alt="Lençóis Maranhenses - Galeria Foto 57" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto58">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.05.jpeg" alt="Lençóis Maranhenses - Galeria Foto 58" loading="lazy">
+      </figure>
+      <figure class="photo photo--sq reveal" data-lightbox="foto59">
+        <img src="WhatsApp Image 2026-05-08 at 07.09.06.jpeg" alt="Lençóis Maranhenses - Galeria Foto 59" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq">
+  <div class="container">
+    <span class="eyebrow reveal">Dúvidas frequentes</span>
+    <h2 class="h2 reveal">Perguntas <em>Frequentes</em></h2>
+    <div class="faq__list">
+      <details class="reveal"><summary>O que devo levar no passeio?</summary><p>Mochila, água, protetor solar, roupas leves, óculos de sol, chapéu e disposição para viver uma aventura real.</p></details>
+      <details class="reveal"><summary>Qual o nível de dificuldade?</summary><p>Varia conforme o roteiro. Passeios de 4x4 e quadriciclo são acessíveis. Travessias exigem condicionamento moderado.</p></details>
+      <details class="reveal"><summary>Como chegar até vocês?</summary><p>Nosso endereço é: 
+Nossa agência é localizada na 
+Rua nova Brasília, santo Amaro do Maranhão
+Cep: 65195-000
+Próx: a orla do rio alegre.</p></details>
+      <details class="reveal"><summary>Precisa de preparo físico?</summary><p>Para passeios curtos, não. Para travessias (3 a 5 dias), um preparo básico faz toda a diferença.</p></details>
+     <details class="reveal"><summary>Onde iniciamos a travessia?</summary><p>A travessia tem início às 8:30 da manhã no cais de Barreirinhas, referência: restaurante jacaré.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVA / FORM ============ -->
+<section class="reserva" id="reserva">
+  <div class="container reserva__grid">
+    <div class="reserva__left">
+      <span class="eyebrow eyebrow--light reveal">Reserva</span>
+      <h2 class="h2 h2--light reveal">Reserve sua aventura.<br/><em>Resposta no WhatsApp.</em></h2>
+      <p class="reveal">Preencha o formulário e seus dados caem direto no WhatsApp do Galego. Você pode selecionar quantos passeios quiser.</p>
+
+      <div class="reserva__contatos">
+        <a href="https://wa.me/5598988588396" target="_blank" class="rc reveal"><i class="fa-brands fa-whatsapp"></i> (98) 98858-8396</a>
+        <a href="mailto:galegotrekking@gmail.com" class="rc reveal"><i class="fa-solid fa-envelope"></i> galegotrekking@gmail.com</a>
+        <a href="https://instagram.com/agencia_galegotrekking" target="_blank" class="rc reveal"><i class="fa-brands fa-instagram"></i> @agencia_galegotrekking</a>
+        <div class="rc reveal"><i class="fa-solid fa-location-dot"></i> Rua nova Brasília, santo Amaro do Maranhão</div>
+      </div>
+    </div>
+
+    <form class="reserva__form reveal" id="reservaForm" novalidate>
+      <h3>Monte sua reserva</h3>
+
+      <label>Nome completo
+        <input type="text" name="nome" required placeholder="Seu nome" />
+      </label>
+
+      <div class="row">
+        <label>CPF
+          <input type="text" name="cpf" inputmode="numeric" placeholder="000.000.000-00" />
+        </label>
+        <label>Telefone
+          <input type="tel" name="telefone" required placeholder="(00) 00000-0000" />
+        </label>
+      </div>
+
+      <label>Email
+        <input type="email" name="email" placeholder="voce@email.com" />
+      </label>
+
+      <div class="row">
+        <label>Data do passeio
+          <input type="date" name="data" required />
+        </label>
+        <label>Pessoas
+          <input type="number" name="pessoas" min="1" value="2" required />
+        </label>
+      </div>
+
+      <label>Passeios escolhidos
+        <div class="chips" id="chipsBox">
+          <span class="chips__empty" id="chipsEmpty">Nenhum passeio selecionado — clique nos cards acima ou abra o seletor</span>
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm" id="openPicker">
+          <i class="fa-solid fa-plus"></i> Adicionar passeios
+        </button>
+      </label>
+
+      <label>Dúvidas / Observações
+        <textarea name="duvidas" rows="3" placeholder="Algum detalhe que devamos saber?"></textarea>
+      </label>
+
+      <button type="submit" class="btn btn--orange btn--full btn--lg">
+        <i class="fa-brands fa-whatsapp"></i> Enviar para o WhatsApp
+      </button>
+      <small class="reserva__disclaimer">Seus dados são enviados direto para (98) 98858-8396 via WhatsApp.</small>
+    </form>
+  </div>
+</section>
+
+<!-- ============ PAGAMENTO / CANCELAMENTO ============ -->
+<section class="pay">
+  <div class="container pay__grid">
+    <div class="pay__card reveal">
+      <h3><i class="fa-solid fa-credit-card"></i> Formas de pagamento</h3>
+      <ul class="pay__list">
+        <li><i class="fa-solid fa-qrcode"></i> Pix</li>
+        <li><i class="fa-regular fa-credit-card"></i> Cartão (até 2x)</li>
+        <li><i class="fa-solid fa-barcode"></i> Boleto</li>
+        <li><i class="fa-solid fa-money-bill-wave"></i> Dinheiro</li>
+      </ul>
+    </div>
+    <div class="pay__card reveal">
+      <h3><i class="fa-solid fa-triangle-exclamation"></i> Política de cancelamento</h3>
+      <ul class="pay__list pay__list--stack">
+        <li><strong>Até 30 dias:</strong> 50% de reembolso</li>
+        <li><strong>15 a 29 dias:</strong> 30% de reembolso</li>
+        <li><strong>Menos de 15 dias:</strong> sem reembolso</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contato">
+  <div class="container footer__grid">
+    <div>
+      <img class="footer__logo" src="https://customer-assets.emergentagent.com/job_5d8f46e0-0727-4684-8adf-743b03ab646a/artifacts/5vaqdp6j_logo%20galego%20trekking%20sem%20fundo.png" alt="Galego Trekking" />
+      <p>Aventura real, nativa e autêntica nos Lençóis Maranhenses.</p>
+    </div>
+    <div>
+      <h4>Links</h4>
+      <a href="#sobre">Sobre</a>
+      <a href="#passeios">Passeios</a>
+      <a href="#travessias">Travessias</a>
+      <a href="#galeria">Galeria</a>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="https://wa.me/5598988588396" target="_blank"><i class="fa-brands fa-whatsapp"></i> (98) 98858-8396</a>
+      <a href="mailto:galegotrekking@gmail.com"><i class="fa-solid fa-envelope"></i> galegotrekking@gmail.com</a>
+      <a href="https://instagram.com/agencia_galegotrekking" target="_blank"><i class="fa-brands fa-instagram"></i> @agencia_galegotrekking</a>
+    </div>
+    <div>
+      <h4>Endereço</h4>
+      <p>Rua nova Brasília - Santo Amaro do Maranhão<br/>Ref.: Próx: a orla do rio alegre<br/>Atendemos: Santo Amaro e Barreirinhas /
+      Cep: 65195-000
+      </p> 
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <span>© <span id="year"></span> Agência Galego Trekking · Todos os direitos reservados</span>
+    <span>Feito com <i class="fa-solid fa-heart" style="color:#FF7A00"></i> nos Lençóis</span>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOAT ============ -->
+<a href="https://wa.me/5598988588396" id="whatsFloat" target="_blank" class="whats-float" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="whats-float__pulse"></span>
+</a>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ============ PICKER MODAL ============ -->
+<div class="picker" id="picker" aria-hidden="true">
+  <div class="picker__backdrop" data-close></div>
+  <div class="picker__panel">
+    <header>
+      <h3>Selecionar passeios</h3>
+      <button class="picker__close" data-close aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+    </header>
+    <div class="picker__list" id="pickerList"><!-- via JS --></div>
+    <footer>
+      <button class="btn btn--ghost" data-close>Cancelar</button>
+      <button class="btn btn--orange" id="pickerDone">Concluir</button>
+    </footer>
+  </div>
+</div>
+
+  <!-- Lightbox Galeria -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox__content">
+      <button class="lightbox__close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+      <div id="lightboxMedia"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
